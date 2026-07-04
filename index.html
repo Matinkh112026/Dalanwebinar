@@ -260,6 +260,11 @@
       font-size: 1rem;
       line-height: 2;
       text-align: justify;
+      margin-bottom: 1.25rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
     }
 
     /* ─── Topics List ──────────────────────────────────────────────────────── */
@@ -449,6 +454,13 @@
       margin-bottom: 1rem;
     }
 
+    .payment-price {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 1rem;
+    }
+
     .payment-card-number {
       direction: ltr;
       unicode-bidi: plaintext;
@@ -464,6 +476,14 @@
       font-size: 0.95rem;
       font-weight: 500;
       color: rgba(255,255,255,0.85);
+    }
+
+    .payment-note {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.6);
+      max-width: 420px;
+      margin: 0 auto 1.6rem;
+      line-height: 1.9;
     }
 
     .cta-button {
@@ -545,7 +565,7 @@
     <!-- hero -->
     <div class="hero-body">
       <span class="hero-eyebrow">گروه روان‌شناسی دالان</span>
-      <h1 class="hero-h1">درمانگری تحلیلی و جامعه بحران‌زده</h1>
+      <h1 class="hero-h1">درمانگری تحلیلی در جامعه بحران‌زده</h1>
       <div class="hero-divider"></div>
       <h2 class="hero-h2">ابژه، پیوند، فروپاشی</h2>
       <div class="hero-date-pill">
@@ -565,25 +585,25 @@
 
       <div class="info-box-header">
         <p class="info-box-title">جزئیات رویداد</p>
-        <p class="info-box-headline">اطلاعات ثبت‌نام و برگزاری</p>
+        <p class="info-box-headline">اطلاعات اجرایی نشست</p>
       </div>
 
       <div class="info-grid">
         <div class="info-cell">
-          <span class="info-cell-label">تاریخ برگزاری</span>
+          <span class="info-cell-label">زمان برگزاری</span>
           <span class="info-cell-value">۱۸ تیرماه</span>
         </div>
         <div class="info-cell">
-          <span class="info-cell-label">مدت زمان</span>
-          <span class="info-cell-value">۳ ساعت آموزش آنلاین به همراه پرسش‌وپاسخ<br>(۲ ساعت آموزش + ۱ ساعت پرسش‌و‌پاسخ)</span>
+          <span class="info-cell-label">مدت</span>
+          <span class="info-cell-value">۳ ساعت (۲ ساعت آموزش + ۱ ساعت پرسش و پاسخ)</span>
         </div>
-        <div class="info-cell span-2">
-          <span class="info-cell-label">پلتفرم برگزاری</span>
-          <span class="info-cell-value">آنلاین در گوگل میت + دسترسی نامحدود به محتوای ضبط شده</span>
+        <div class="info-cell">
+          <span class="info-cell-label">بستر برگزاری</span>
+          <span class="info-cell-value">آنلاین (Google Meet)</span>
         </div>
-        <div class="info-cell span-2">
-          <span class="info-cell-label">هزینه ثبت‌نام</span>
-          <span class="info-cell-value price">۶۵۰ هزار تومان</span>
+        <div class="info-cell">
+          <span class="info-cell-label">دسترسی به ضبط جلسه</span>
+          <span class="info-cell-value">نامحدود</span>
         </div>
       </div>
 
@@ -601,10 +621,16 @@
       <article class="card">
         <div class="section-label">
           <div class="section-label-icon icon-intro">🔬</div>
-          <h3>معرفی وبینار</h3>
+          <h3>معرفی نشست</h3>
         </div>
         <p>
-          در ایران امروز که تجربه‌ی جنگ و ناامنی جمعی به‌طور هم‌زمان ذهن مراجع و درمانگر را تحت فشار قرار می‌دهد، فرایند درمانگری با چالش‌هایی عمیق و چندلایه مواجه می‌شود. این وبینار با تمرکز بر ظرفیت درمانگر برای نگه‌داشتن فضای درمان در شرایط بحران، می‌کوشد پاسخی بالینی و قابل اتکا به این پرسش بنیادین بدهد که چگونه می‌توان در دل بی‌ثباتی، اضطراب و آشوب بیرونی، همچنان حضور درمانی را حفظ کرد، رابطه را از گسست مصون، و امکان فکر کردن و تجربه‌کردن را در اتاق درمان زنده نگه داشت.
+          در این روزها درمانگران در ایران بیش از گذشته تحت فشار قرار گرفته‌اند. نه فقط به‌خاطر پیچیدگی‌های کار بالینی، بلکه به‌دلیل شرایط اجتماعی و فرهنگی‌ای که به‌طور مداوم وارد فضای درمان می‌شود و آن را تحت تأثیر قرار می‌دهد. بسیاری از درمانگران امروز در موقعیتی قرار می‌گیرند که ابزارهای آموزشی گذشته به‌تنهایی پاسخ‌گو نیست.
+        </p>
+        <p>
+          در بافت ایران ۱۴۰۵، این فشار شکل پیچیده‌تری هم پیدا کرده است؛ جایی که تجربه ناامنی‌های اجتماعی و جمعی، نه بیرون از اتاق درمان، بلکه درون آن بازتاب پیدا می‌کند و هم‌زمان بر ذهن مراجع و خود درمانگر اثر می‌گذارد.
+        </p>
+        <p>
+          تمرکز اصلی این نشست بر این است که درمانگر در چنین زمینه‌ای چگونه می‌تواند رابطه درمانی را حفظ کند، کار تحلیلی را پیش ببرد، و در عین حال با فشارهای بیرونی مراجع و جامعه‌ای که خودش نیز در آن زیست می‌کند مواجه بماند؛ بدون اینکه فضای درمان از هم بپاشد یا به سطحی‌سازی و آرام‌سازی صرف فروکاسته شود.
         </p>
       </article>
 
@@ -612,28 +638,28 @@
       <article class="card">
         <div class="section-label">
           <div class="section-label-icon icon-topics">📋</div>
-          <h3>محورهای مورد بررسی در این وبینار</h3>
+          <h3>محورهای موردبحث در نشست</h3>
         </div>
         <ul class="topics-list">
           <li>
             <span class="bullet-mark"></span>
-            <span>واکاوی تجربه‌ی اضطراب و فرسایش هیجانی در درمانگر، و تأثیر آن بر ظرفیت روانی او برای نگه‌داشتن فضای درمان</span>
+            <span>تجربه فرسودگی، اضطراب و درگیری هیجانی درمانگر و اثر آن بر ظرفیت نگه‌داشتن فضای درمان</span>
           </li>
           <li>
             <span class="bullet-mark"></span>
-            <span>بررسی دگرگونی‌های الگوهای انتقال و انتقال متقابل در بستر ناامنی جمعی</span>
+            <span>تغییر الگوهای انتقال و انتقال متقابل در بستر ناامنی جمعی</span>
           </li>
           <li>
             <span class="bullet-mark"></span>
-            <span>تمایز بالینی میان «holding» و «reassurance» و پیامدهای هر یک برای تنظیم هیجانی مراجع در شرایط بحران</span>
+            <span>تفاوت میان «حفظ فضا و ظرفیت فکر کردن» با «آرام‌سازی فوری مراجع» و پیامدهای هرکدام</span>
           </li>
           <li>
             <span class="bullet-mark"></span>
-            <span>تحلیل چالش‌های حفظ سِتینگ درمانی و بازتعریف مرزها و چارچوب کار بالینی</span>
+            <span>چالش‌های حفظ سِتینگ و بازتعریف مرزهای درمان در شرایط بی‌ثبات</span>
           </li>
           <li>
             <span class="bullet-mark"></span>
-            <span>بررسی تفاوت‌های مداخله بالینی بر اساس ساختارهای شخصیتی (نوروتیک، مرزی، سایکوتیک) در مواجهه با بحران‌های جمعی</span>
+            <span>تفاوت مداخلات بالینی در ساختارهای شخصیتی مختلف در مواجهه با بحران‌های جمعی</span>
           </li>
         </ul>
       </article>
@@ -642,21 +668,13 @@
       <article class="card">
         <div class="section-label">
           <div class="section-label-icon icon-who">👥</div>
-          <h3>این وبینار مناسب چه‌کسانی است؟</h3>
+          <h3>این برنامه برای چه کسانی مناسب است؟</h3>
         </div>
         <p>
-          این وبینار مناسب روان‌درمانگرانی است که در جست‌وجوی سوپرویژن مستمر، عمیق و حرفه‌ای برای ارتقای کار بالینی خود هستند. همچنین برای درمانگرانی که می‌خواهند در مواجهه با فشارهای ناشی از بحران‌های جمعی، ظرفیت تحلیلی و نگه‌دارندگی خود را تقویت کرده و با دقت و انسجام بیشتری در جلسات درمان حضور داشته باشند.
+          این برنامه برای درمانگرانی طراحی شده که در کار بالینی خود با یکی یا چند مورد از این تجربه‌ها روبه‌رو هستند.
         </p>
-      </article>
-
-      <!-- Section 4 — Recording Access -->
-      <article class="card">
-        <div class="section-label">
-          <div class="section-label-icon icon-rec">🎞️</div>
-          <h3>دسترسی به محتوای ضبط شده</h3>
-        </div>
         <p>
-          این جلسه ضبط خواهد شد و شما به محتوای آنلاین آن به‌صورت نامحدود دسترسی خواهید داشت.
+          همچنین مناسب دانشجویان و علاقه‌مندان رویکردهای روان‌تحلیلی است که می‌خواهند فهم دقیق‌تری از کار بالینی در شرایط ناپایدار به دست آورند.
         </p>
       </article>
 
@@ -673,9 +691,11 @@
       <h2 class="cta-headline">اطلاعات واریز جهت ثبت‌نام:</h2>
       <div class="payment-box">
         <p class="payment-label">💳 اطلاعات واریز:</p>
+        <p class="payment-price">هزینه ثبت‌نام: ۶۵۰ هزار تومان</p>
         <p class="payment-card-number">6219 8619 1533 3099</p>
         <p class="payment-name">به نام: فخرالدین اسمعیلی دارستانی</p>
       </div>
+      <p class="payment-note">📝 یادآوری کوچک: لطفاً پس از انجام واریز، تصویر فیش پرداخت رو برامون ارسال کنید تا ثبت‌نام شما قطعی و نهایی بشه.</p>
       <p class="cta-sub">ظرفیت محدود — همین حالا اقدام کنید</p>
       <a class="cta-button" href="https://t.me/Karshenas_dalan" target="_blank" rel="noopener noreferrer">ارسال رسید پرداخت</a>
     </div>
